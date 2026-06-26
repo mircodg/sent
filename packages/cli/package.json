@@ -1,0 +1,9 @@
+{
+	"name": "sent",
+	"version": "0.0.0",
+	"dependencies": {
+		"commander": "^15.0.0"
+	},
+	"private": true,
+	"type": "module"
+}
