@@ -2,7 +2,8 @@
 	"name": "sent",
 	"version": "0.0.0",
 	"dependencies": {
-		"commander": "^15.0.0"
+		"commander": "^15.0.0",
+		"sent-core": "workspace:*"
 	},
 	"private": true,
 	"type": "module"
