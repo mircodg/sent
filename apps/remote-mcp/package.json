@@ -1,0 +1,14 @@
+{
+	"name": "sent-remote-mcp",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.29.0",
+		"hono": "^4.12.27",
+		"sent-core": "workspace:*"
+	}
+}
