@@ -1,0 +1,13 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"mcp": {
+		"sent": {
+			"type": "local",
+			"command": ["bun", "run", "dev:local-mcp"],
+			"env": {
+				"TELEGRAM_BOT_TOKEN": "<your-bot-token>"
+			},
+			"enabled": true
+		}
+	}
+}
